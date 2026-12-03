@@ -4,7 +4,7 @@ The official client targets macOS and Debian. This port puts the same binaries o
 
 - Repository: [ivcained/gnosis-openwrt](https://github.com/ivcained/gnosis-openwrt)
 - Maintained outside the official project. Not endorsed by Gnosis. Report issues in that repository.
-- Packaged: client 1.3.1 (`gnosisvpn-1.3.1-r1.apk`), repacked from the official `.deb`.
+- Packaged: client 1.3.1 (`gnosisvpn-1.3.1-r2.apk`), repacked from the official `.deb`. The feed rebuilds itself when upstream publishes; the filename above is the current one, and the signed index always names the latest build.
 - Tested device: Cudy TR3000 v1, OpenWrt 25.12.6 (`mediatek/filogic`); the routing behaviour was verified with 1.2.0 and the binary set is the same.
 
 ## Install from the signed feed
@@ -23,7 +23,7 @@ Without the feed, install a single package and accept that it is unsigned:
 
 ```sh
 wget -O /tmp/gnosisvpn.apk \
-  https://ivcained.github.io/gnosis-openwrt/25.12/aarch64_cortex-a53/gnosisvpn-1.3.1-r1.apk
+  https://ivcained.github.io/gnosis-openwrt/25.12/aarch64_cortex-a53/gnosisvpn-1.3.1-r2.apk
 apk add --allow-untrusted /tmp/gnosisvpn.apk
 ```
 
