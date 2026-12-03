@@ -37,7 +37,7 @@ Maintained outside the official project. Not endorsed by Gnosis; report issues i
 
 - [gnosis-openwrt](https://github.com/ivcained/gnosis-openwrt) - OpenWrt `apk` package and signed feed that puts the Gnosis VPN client on aarch64 consumer routers, with LAN-only steering so the router keeps its own uplink (Tailscale, SSH, DNS) while clients exit through the mixnet.
   - [Router guide](docs/openwrt-router.md) - what it does, install, verification, and limits.
-  - Tested on Cudy TR3000 v1, OpenWrt 25.12.6 (mediatek/filogic), client 1.2.0. Throughput is mixnet throughput, roughly 1-3 Mbit/s on that box.
+  - Packages client 1.3.1 and republishes automatically when upstream releases. Tested on Cudy TR3000 v1, OpenWrt 25.12.6 (mediatek/filogic). Throughput is mixnet throughput, roughly 1-3 Mbit/s on that box.
 
 Adding a port, script, or guide? See [Contributing](#contributing).
 
